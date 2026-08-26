@@ -1,0 +1,62 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    doc = """Generated from Composed Stage of root layer /tmp/tmpmpyi3v_k/akita_black_bowl.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_akita_black_bowl_isaacsim_i2e11cg8/usdex_akita_black_bowl_isaacsim/akita_black_bowl.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_akita_black_bowl_isaacsim_i2e11cg8/temp_akita_black_bowl_isaacsim/akita_black_bowl_isaacsim.usd
+
+
+Generated from Composed Stage of root layer /home/user/isaacsim/IsaacSimplerEnv/assets/black_bowl/black_bowl_obj/akita_black_bowl_isaacsim/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Scope "Instances"
+{
+    def Xform "visual_model" (
+        prepend references = @./geometries.usd@</Geometries/visual_model>
+    )
+    {
+        over "visual_model" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/visual_model/VisualMaterials/akita_black_bowl>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </akita_black_bowl/Physics/PhysicsMaterial>
+            int mjc:group = 1
+            double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+            double[] mjc:solref = [0.001, 1]
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 100
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "akita_black_bowl" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/akita_black_bowl>
+            )
+            {
+            }
+        }
+    }
+}
+

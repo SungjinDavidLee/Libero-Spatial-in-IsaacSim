@@ -1,0 +1,1 @@
+{"ok": true, "service": "openvla", "center_crop": true, "square_crop": true, "image_size": 224, "crop_area": 0.35, "linear_zoom": 1.6903085094570331, "preprocess_owner": "server_only", "returns_processed_rgb": true, "supports_policy_crop": true, "gripper_convention": "openvla_libero_0_close_1_open"}

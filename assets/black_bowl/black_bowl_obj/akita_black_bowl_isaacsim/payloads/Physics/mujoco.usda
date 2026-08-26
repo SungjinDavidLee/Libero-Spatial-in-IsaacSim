@@ -1,0 +1,411 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "akita_black_bowl"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpmpyi3v_k/akita_black_bowl.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_akita_black_bowl_isaacsim_i2e11cg8/usdex_akita_black_bowl_isaacsim/akita_black_bowl.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_akita_black_bowl_isaacsim_i2e11cg8/temp_akita_black_bowl_isaacsim/akita_black_bowl_isaacsim.usd
+
+
+Generated from Composed Stage of root layer /home/user/isaacsim/IsaacSimplerEnv/assets/black_bowl/black_bowl_obj/akita_black_bowl_isaacsim/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "akita_black_bowl"
+{
+    over "Geometry"
+    {
+        over "Body"
+        {
+            over "bottom_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
+            over "top_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
+            over "horizontal_radius_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
+            over "object"
+            {
+                over "collision"
+                {
+                    over "collision_box_00" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_01" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_02" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_03" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_04" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_05" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_06" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_07" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_08" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_09" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_10" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_11" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_12" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_13" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_14" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_15" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_16" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_17" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_18" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_19" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_20" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_21" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_22" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_23" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_24" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_25" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_26" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_27" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_28" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_29" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_30" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_31" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_32" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_33" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_34" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_35" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_36" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_37" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_38" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "collision_box_39" (
+                        prepend apiSchemas = ["MjcCollisionAPI"]
+                    )
+                    {
+                        uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                        uniform double[] mjc:solref = [0.001, 1]
+                    }
+
+                    over "visual_model"
+                    {
+                        over "visual_model"
+                        {
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "PhysicsMaterial" (
+            prepend apiSchemas = ["MjcMaterialAPI"]
+        )
+        {
+            uniform double mjc:rollingfriction = 0.1
+            uniform double mjc:torsionalfriction = 0.3
+        }
+    }
+
+    over "Materials"
+    {
+    }
+
+    over "VisualMaterials"
+    {
+    }
+}
+
+over "PhysicsScene" (
+    prepend apiSchemas = ["MjcSceneAPI"]
+)
+{
+    uniform bool mjc:flag:multiccd = 0
+}
+

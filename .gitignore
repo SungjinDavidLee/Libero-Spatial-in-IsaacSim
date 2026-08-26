@@ -1,0 +1,17 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local model files and checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Large local experiment directories
+experiments/
+runtime_logs/

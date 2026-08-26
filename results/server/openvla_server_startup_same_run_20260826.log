@@ -1,0 +1,5 @@
+2026-08-26 12:10:23,173 | INFO | loading processor: openvla/openvla-7b-finetuned-libero-spatial
+2026-08-26 12:10:26,506 | INFO | loading model: openvla/openvla-7b-finetuned-libero-spatial
+2026-08-26 12:10:31,818 | INFO | OpenVLA ready: device=cuda dtype=bfloat16 unnorm_key=libero_spatial center_crop=True square_crop=True crop_area=0.35 image_size=224x224
+2026-08-26 12:10:31,818 | INFO | listening on http://127.0.0.1:8000
+2026-08-26 12:10:31,818 | INFO | health: GET /health; inference: POST /predict

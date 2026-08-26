@@ -1,0 +1,93 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "cookies"
+    doc = """Generated from Composed Stage of root layer /tmp/tmp2twbmnm4/cookies.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_cookies_isaac_compatible_rwx_7hra/usdex_cookies_isaac_compatible/cookies.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_cookies_isaac_compatible_rwx_7hra/temp_cookies_isaac_compatible/cookies_isaac_compatible.usd
+
+
+Generated from Composed Stage of root layer /home/user/LIBERO/libero/libero/assets/articulated_objects/cookies_isaac_compatible/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "cookies"
+{
+    over "Geometry"
+    {
+        over "Body"
+        {
+            over "bottom_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
+            over "top_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
+            over "horizontal_radius_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
+            over "object"
+            {
+                over "Box" (
+                    prepend apiSchemas = ["MjcCollisionAPI"]
+                )
+                {
+                    uniform double[] mjc:solimp = [0.998, 0.998, 0.001, 0.5, 2]
+                    uniform double[] mjc:solref = [0.001, 1]
+                }
+
+                over "cookies_vis"
+                {
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "PhysicsMaterial" (
+            prepend apiSchemas = ["MjcMaterialAPI"]
+        )
+        {
+            uniform double mjc:rollingfriction = 0.1
+            uniform double mjc:torsionalfriction = 0.3
+        }
+    }
+
+    over "Materials"
+    {
+    }
+
+    over "VisualMaterials"
+    {
+    }
+}
+
+over "PhysicsScene" (
+    prepend apiSchemas = ["MjcSceneAPI"]
+)
+{
+    uniform bool mjc:flag:multiccd = 0
+}
+

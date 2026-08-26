@@ -1,0 +1,94 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "fr5_cell"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpc63axolq/fr5_cell.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_fr5_cell_topview_zh46cd7a/usdex_fr5_cell_topview/fr5_cell.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_fr5_cell_topview_zh46cd7a/temp_fr5_cell_topview/fr5_cell_topview.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "fr5_cell" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    prepend rel isaac:physics:robotJoints = [
+        </fr5_cell/Physics/world_to_table>,
+        </fr5_cell/Physics/table_to_plate>,
+        </fr5_cell/Physics/world_to_sensor_mount_vertical>,
+        </fr5_cell/Physics/world_to_sensor_mount_horizontal>,
+    ]
+    prepend rel isaac:physics:robotLinks = [
+        </fr5_cell/Geometry/world/table_link>,
+        </fr5_cell/Geometry/world/sensor_mount_vertical_link>,
+        </fr5_cell/Geometry/world/sensor_mount_horizontal_link>,
+        </fr5_cell/Geometry/world/table_link/arm_plate_link>,
+    ]
+    token isaac:robotType = "Default"
+
+    over "Geometry"
+    {
+        over "world"
+        {
+            over "table_link" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+                over "arm_plate_link" (
+                    prepend apiSchemas = ["IsaacLinkAPI"]
+                )
+                {
+                }
+            }
+
+            over "sensor_mount_vertical_link" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+            }
+
+            over "sensor_mount_horizontal_link" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "world_to_table" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "table_to_plate" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "world_to_sensor_mount_vertical" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "world_to_sensor_mount_horizontal" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+    }
+}
+

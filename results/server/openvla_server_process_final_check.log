@@ -1,0 +1,1 @@
+2679277 Wed Aug 26 12:07:14 2026 python openvla_server.py --model openvla/openvla-7b-finetuned-libero-spatial --unnorm-key libero_spatial --host 127.0.0.1 --port 8000 --device cuda --dtype bfloat16 --center-crop --square-crop --center-crop-area 0.35
